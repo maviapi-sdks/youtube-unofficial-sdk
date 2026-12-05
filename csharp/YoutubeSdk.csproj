@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>YoutubeSdk</RootNamespace>
+    <Version>0.1.0</Version>
+    <Description>Unofficial YouTube API client</Description>
+    <RepositoryUrl>https://github.com/maviapi-sdks/youtube-unofficial-sdk</RepositoryUrl>
+  </PropertyGroup>
+</Project>

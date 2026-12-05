@@ -1,0 +1,32 @@
+{
+  "name": "youtube-unofficial-sdk",
+  "version": "0.1.0",
+  "description": "Unofficial YouTube API client",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./javascript/index.d.ts",
+      "default": "./javascript/index.js"
+    }
+  },
+  "types": "./javascript/index.d.ts",
+  "files": [
+    "javascript"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "youtube",
+    "youtube-api",
+    "unofficial",
+    "sdk",
+    "maviapi"
+  ],
+  "homepage": "https://maviapi.com/apis/youtube",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maviapi-sdks/youtube-unofficial-sdk.git"
+  },
+  "license": "MIT"
+}
